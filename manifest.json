@@ -1,0 +1,27 @@
+{
+  "name": "アイデアバコ｜授業・学級のアイデアをためる箱",
+  "short_name": "アイデアバコ",
+  "description": "授業・学級・行事・仕事の工夫の思いつきを、ひとことで放りこめる箱。書きっぱなしにならないように、毎日1つ「箱からのおすすめ」が出てきます。2つのアイデアをくじで組み合わせて新しい案を考えたり、「やってみた」の結果を残したり。季節や単元の札で",
+  "id": "/idea-box/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#ca8a04",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
